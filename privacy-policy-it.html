@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <title>SmartCoach – Informativa sulla Privacy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background-color: #f7f7f7;
+      color: #222;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px 16px 40px;
+      background-color: #fff;
+    }
+    h1, h2, h3 {
+      color: #111;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.4rem;
+    }
+    h2 {
+      margin-top: 1.8rem;
+      font-size: 1.4rem;
+    }
+    h3 {
+      margin-top: 1.2rem;
+      font-size: 1.1rem;
+    }
+    p {
+      margin: 0.4rem 0 0.8rem;
+    }
+    ul {
+      margin: 0.4rem 0 0.8rem 1.2rem;
+    }
+    .meta {
+      font-size: 0.9rem;
+      color: #555;
+      margin-bottom: 1.4rem;
+    }
+    a {
+      color: #0070c9;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .section-title {
+      border-bottom: 1px solid #e0e0e0;
+      padding-bottom: 0.2rem;
+      margin-bottom: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Informativa sulla Privacy di SmartCoach</h1>
+    <p class="meta">Ultimo aggiornamento: 28 Novembre 2025</p>
+
+    <p>
+      SmartCoach (“noi”, “ci”, “nostro”) è sviluppato e pubblicato da
+      <strong>Andrea Piscopo</strong> come sviluppatore individuale.
+      Ci impegniamo a proteggere la tua privacy e ad assicurare trasparenza nel trattamento delle tue informazioni personali.
+      Questa Informativa descrive quali dati raccogliamo, come li utilizziamo, per quanto tempo li conserviamo e quali diritti hai come utente.
+    </p>
+
+    <p>
+      Per qualsiasi domanda puoi contattarci a:
+      <a href="mailto:andreapiscopo21@gmail.com">andreapiscopo21@gmail.com</a>.
+    </p>
+
+    <h2 class="section-title">1. Dati che Raccogliamo</h2>
+
+    <p>Raccogliamo diverse categorie di informazioni quando utilizzi SmartCoach.</p>
+
+    <h3>1.1 Dati forniti direttamente dall’utente</h3>
+    <p>Raccogliamo le informazioni che inserisci quando crei o utilizzi il tuo account, tra cui:</p>
+    <ul>
+      <li>Dettagli dell’account (nome, email, password)</li>
+      <li>Dati del profilo: età, sesso, peso, altezza, battito cardiaco a riposo, livello di forma fisica</li>
+      <li>Informazioni sullo stile di vita (es. professione, livello di attività, frequenza degli allenamenti)</li>
+      <li>Infortuni, limitazioni, condizioni mediche rilevanti (fornite volontariamente)</li>
+      <li>Messaggi di testo inviati nella chat integrata</li>
+      <li>Obiettivi, preferenze e impostazioni di allenamento</li>
+    </ul>
+
+    <h3>1.2 Dati raccolti automaticamente</h3>
+    <p>Quando utilizzi SmartCoach possiamo raccogliere automaticamente:</p>
+    <ul>
+      <li>Informazioni sul dispositivo (modello, versione del sistema operativo)</li>
+      <li>Indirizzo IP e metadati tecnici per sicurezza e diagnostica</li>
+      <li>Informazioni sull’utilizzo dell’app per analisi di errori e performance</li>
+      <li>Cookie o tecnologie simili per autenticazione e gestione della sessione</li>
+    </ul>
+
+    <h3>1.3 Dati provenienti da servizi terzi</h3>
+    <p>Se scegli di collegare account esterni, riceviamo i dati da questi servizi.</p>
+
+    <h4>Strava</h4>
+    <ul>
+      <li>Attività tracciate tramite GPS (corsa, ciclismo, nuoto, ecc.)</li>
+      <li>Attività indoor</li>
+      <li>Metadati delle attività come durata, passo, distanza, frequenza cardiaca (se disponibile)</li>
+      <li>Informazioni del profilo Strava (nome, ID atleta, immagine profilo)</li>
+    </ul>
+
+    <p><strong>Nota importante:</strong> SmartCoach non raccoglie dati GPS direttamente dal tuo dispositivo.
+      Le tracce GPS provengono esclusivamente dalle attività importate da Strava.</p>
+
+    <h3>1.4 Dati inviati a OpenAI</h3>
+    <p>
+      Per fornire suggerimenti personalizzati e generare consigli tramite intelligenza artificiale,
+      SmartCoach invia alcuni dati alle API di OpenAI, tra cui:
+    </p>
+    <ul>
+      <li>Messaggi e domande che invii nella chat</li>
+      <li>Dati del profilo, incluso il tuo nome</li>
+      <li>Riepiloghi delle attività importate da Strava</li>
+      <li>Infortuni, note, cronologia di allenamento e altre informazioni fornite</li>
+      <li>Informazioni contestuali necessarie a generare risposte accurate e personalizzate</li>
+    </ul>
+    <p>
+      Non inviamo il tuo indirizzo email né identificativi tecnici (come ID Auth0) a OpenAI.
+      OpenAI elabora i dati esclusivamente per produrre le risposte della chat.
+      Secondo le loro policy, i contenuti inviati tramite API non vengono utilizzati per addestrare i modelli.
+    </p>
+
+    <h3>1.5 Registrazione dei messaggi (fase beta)</h3>
+    <p>
+      Durante la fase beta di SmartCoach, tutte le conversazioni della chat
+      (i messaggi inviati dall’utente e le risposte dell’assistente)
+      vengono salvate nel nostro CMS Strapi.
+    </p>
+    <p>Questi dati sono utilizzati per:</p>
+    <ul>
+      <li>Analisi e miglioramento dell’app</li>
+      <li>Debugging e risoluzione di errori</li>
+      <li>Valutazione della qualità del servizio</li>
+      <li>Comprendere meglio le esigenze degli utenti</li>
+    </ul>
+    <p>
+      I messaggi <strong>non sono crittografati end-to-end</strong>.
+      La registrazione dei messaggi in Strapi verrà rimossa al termine della fase beta.
+    </p>
+
+    <h2 class="section-title">2. Come Utilizziamo i Dati</h2>
+
+    <p>Utilizziamo i dati raccolti per i seguenti scopi:</p>
+    <ul>
+      <li>Creare e gestire il tuo account SmartCoach</li>
+      <li>Fornire analisi di allenamento e suggerimenti personalizzati</li>
+      <li>Generare risposte tramite AI usando OpenAI</li>
+      <li>Importare attività da Strava</li>
+      <li>Migliorare le funzionalità dell’app e l’esperienza utente</li>
+      <li>Monitorare la sicurezza e prevenire abusi o frodi</li>
+      <li>Fornire supporto tecnico</li>
+      <li>Comunicare aggiornamenti importanti</li>
+      <li>Ottemperare a obblighi legali</li>
+    </ul>
+
+    <h2 class="section-title">3. Basi Giuridiche del Trattamento (GDPR)</h2>
+
+    <p>Per gli utenti nell’Unione Europea / SEE trattiamo i dati personali in base a:</p>
+    <ul>
+      <li><strong>Esecuzione del contratto:</strong> per creare e gestire l’account e fornire le funzionalità dell’app.</li>
+      <li><strong>Consenso:</strong> per collegare servizi esterni (es. Strava) o inviare i dati a OpenAI.</li>
+      <li><strong>Legittimo interesse:</strong> per sicurezza, diagnostica e miglioramento dell’app.</li>
+      <li><strong>Obbligo legale:</strong> per adempiere a normative applicabili.</li>
+    </ul>
+
+    <h2 class="section-title">4. Condivisione dei Dati</h2>
+
+    <p>Non vendiamo i tuoi dati personali.</p>
+
+    <h3>4.1 Fornitori di servizi</h3>
+    <p>Collaboriamo con terze parti affidabili che trattano dati per nostro conto, tra cui:</p>
+    <ul>
+      <li><strong>OpenAI</strong> — generazione delle risposte AI</li>
+      <li><strong>Heroku</strong> — hosting del backend</li>
+      <li><strong>MongoDB Atlas</strong> — database</li>
+      <li><strong>Bunny.net</strong> — CDN e hosting media</li>
+      <li><strong>Auth0</strong> — autenticazione</li>
+    </ul>
+
+    <h3>4.2 Integrazioni di terze parti</h3>
+    <p>Se colleghi il tuo account Strava:</p>
+    <ul>
+      <li>Importiamo i tuoi dati da Strava</li>
+      <li>Non carichiamo né modifichiamo attività su Strava</li>
+    </ul>
+
+    <h3>4.3 Obblighi legali</h3>
+    <p>Possiamo divulgare dati se richiesto dalla legge.</p>
+
+    <h2 class="section-title">5. Conservazione e Sicurezza dei Dati</h2>
+
+    <p>
+      Utilizziamo misure di sicurezza standard del settore, incluso:
+    </p>
+    <ul>
+      <li>Crittografia dei dati in transito (HTTPS)</li>
+      <li>Hosting sicuro su Heroku e MongoDB Atlas</li>
+      <li>Hashing sicuro delle password</li>
+      <li>Controllo degli accessi e audit</li>
+      <li>Accesso ai dati limitato al personale autorizzato</li>
+    </ul>
+
+    <p>I messaggi della chat durante la beta non sono crittografati end-to-end.</p>
+
+    <h2 class="section-title">6. Trasferimenti Internazionali</h2>
+
+    <p>
+      I tuoi dati possono essere trattati o archiviati in paesi al di fuori della tua giurisdizione.
+      Utilizziamo:
+    </p>
+    <ul>
+      <li>Clausole Contrattuali Standard (SCC)</li>
+      <li>Accordi sul trattamento dati</li>
+      <li>Altre misure richieste dalla legge</li>
+    </ul>
+
+    <h2 class="section-title">7. Periodo di Conservazione</h2>
+
+    <h3>7.1 Dati dell’account</h3>
+    <p>Conservati finché il tuo account rimane attivo.</p>
+
+    <h3>7.2 Messaggi della chat (beta)</h3>
+    <p>
+      Conserviamo i messaggi fino a <strong>6 mesi</strong> o fino alla tua richiesta di eliminazione.
+      Questa funzione sarà rimossa dopo la beta.
+    </p>
+
+    <h3>7.3 Dati delle attività</h3>
+    <p>Eliminati alla cancellazione definitiva dell’account.</p>
+
+    <h2 class="section-title">8. Eliminazione dell’Account e dei Dati</h2>
+
+    <p>Dopo una richiesta di eliminazione:</p>
+    <ul>
+      <li>Il tuo account entra in un <strong>periodo di grazia di 7 giorni</strong></li>
+      <li>Durante questo tempo puoi annullare la richiesta</li>
+      <li>Trascorsi i 7 giorni, i dati vengono eliminati definitivamente</li>
+    </ul>
+
+    <p>La cancellazione comprende:</p>
+    <ul>
+      <li>Dati del profilo</li>
+      <li>Attività importate da Strava</li>
+      <li>Messaggi della chat</li>
+      <li>Altri identificativi personali</li>
+    </ul>
+
+    <p>Possiamo mantenere dati anonimizzati per fini statistici.</p>
+
+    <h2 class="section-title">9. Privacy dei Minori</h2>
+
+    <p>
+      SmartCoach è destinato a un pubblico generale, ma non è rivolto a minori di 13 anni.
+      Non raccogliamo volontariamente dati personali da minori di tale età.
+    </p>
+
+    <h2 class="section-title">10. Diritti dell’Utente</h2>
+
+    <p>Hai il diritto di:</p>
+    <ul>
+      <li>Accedere ai tuoi dati</li>
+      <li>Richiederne la rettifica</li>
+      <li>Richiedere la cancellazione</li>
+      <li>Richiedere la portabilità</li>
+      <li>Revocare il consenso</li>
+      <li>Opporsi o limitare il trattamento</li>
+    </ul>
+
+    <p>
+      Per esercitare i tuoi diritti contattaci a:
+      <a href="mailto:andreapiscopo21@gmail.com">andreapiscopo21@gmail.com</a>.
+    </p>
+
+    <h2 class="section-title">11. Modifiche alla Presente Informativa</h2>
+
+    <p>
+      Questa Informativa può essere aggiornata nel tempo.
+      In caso di modifiche rilevanti, ti informeremo tramite l’app o email.
+    </p>
+
+    <h2 class="section-title">12. Contatti</h2>
+
+    <p>
+      Per domande sulla privacy puoi contattarci a:<br />
+      <strong>Email:</strong>
+      <a href="mailto:andreapiscopo21@gmail.com">andreapiscopo21@gmail.com</a><br />
+      <strong>Oggetto:</strong> Privacy SmartCoach
+    </p>
+  </div>
+</body>
+</html>
